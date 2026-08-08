@@ -1,0 +1,10 @@
+source_id,platform,name,url,access_date,purpose,tos_url,legal_notes,status
+SRC-0001,polymarket,Polymarket official documentation,TODO,2026-08-08,Future Polymarket ingestion and citation review,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0002,polymarket,Polymarket Dune decoded tables / Dune query source,TODO,2026-08-08,Future Polymarket onchain analytics source,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0003,polymarket,Dune documentation,TODO,2026-08-08,Future Dune source documentation and query guidance,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0004,limitless,Limitless official documentation,TODO,2026-08-08,Future Limitless ingestion and citation review,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0005,limitless,Limitless Base subgraph or RPC source,TODO,2026-08-08,Future Limitless market ingestion source,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0006,predict_fun,Predict.fun official documentation,TODO,2026-08-08,Future Predict.fun ingestion and citation review,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0007,predict_fun,Predict.fun BNB Chain subgraph or RPC source,TODO,2026-08-08,Future Predict.fun market ingestion source,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0008,limitless,Base documentation,TODO,2026-08-08,Future Base chain documentation for Limitless ingestion,TODO,Do not ingest until URL and ToS are verified.,needs_verification
+SRC-0009,predict_fun,BNB Chain documentation,TODO,2026-08-08,Future BNB chain documentation for Predict.fun ingestion,TODO,Do not ingest until URL and ToS are verified.,needs_verification
