@@ -4,10 +4,10 @@ install:
 	.venv/Scripts/python -m pip install -r requirements.txt
 
 init:
-	@echo "TODO: init script not added in Part 1 scaffold"
+	.venv/Scripts/python scripts/init_db.py
 
 demo:
-	@echo "TODO: demo pipeline not added in Part 1 scaffold"
+	.venv/Scripts/python scripts/demo_pipeline.py
 
 test:
 	.venv/Scripts/python -m pytest -q

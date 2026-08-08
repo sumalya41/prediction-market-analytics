@@ -1,0 +1,12 @@
+event_id,platform,chain,market_id,market_title,description,tags,event_ts,amount_usd,source_id,raw_json
+PM-0001,polymarket,polygon,pm-market-001,Will the US presidential election be won by the Republican candidate?,US election market,politics|us|election,2026-08-01T00:00:00Z,1000,SRC-0001,"{\"source\":\"sample\",\"platform\":\"polymarket\"}"
+PM-0002,polymarket,polygon,pm-market-002,Will Bitcoin close above $100k this quarter?,BTC price market,crypto|bitcoin|global,2026-08-02T00:00:00Z,2500,SRC-0002,"{\"source\":\"sample\",\"platform\":\"polymarket\"}"
+PM-0003,polymarket,polygon,pm-market-003,Will the NBA finals go to seven games?,Basketball playoff market,sports|nba|north_america,2026-08-03T00:00:00Z,750,SRC-0003,"{\"source\":\"sample\",\"platform\":\"polymarket\"}"
+PM-0004,polymarket,polygon,pm-market-004,Will CPI inflation print below 3%?,US macroeconomic indicator,macro|inflation|us,2026-08-04T00:00:00Z,1800,SRC-0004,"{\"source\":\"sample\",\"platform\":\"polymarket\"}"
+PM-0005,polymarket,polygon,pm-market-005,Will an Oscar win be announced for best picture?,Awards and entertainment,entertainment|oscars|global,2026-08-05T00:00:00Z,600,SRC-0005,"{\"source\":\"sample\",\"platform\":\"polymarket\"}"
+LM-0001,limitless,base,lm-market-001,Will the ECB keep rates unchanged?,European macro market,macro|ecb|europe,2026-08-01T12:00:00Z,900,SRC-0006,"{\"source\":\"sample\",\"platform\":\"limitless\"}"
+LM-0002,limitless,base,lm-market-002,Will France win the next football championship?,European sports market,sports|football|europe,2026-08-02T12:00:00Z,1100,SRC-0007,"{\"source\":\"sample\",\"platform\":\"limitless\"}"
+LM-0003,limitless,base,lm-market-003,Will Japan announce new GDP growth this quarter?,Asia-Pacific macro market,macro|gdp|asia_pacific,2026-08-03T12:00:00Z,1300,SRC-0008,"{\"source\":\"sample\",\"platform\":\"limitless\"}"
+PF-0001,predict_fun,bsc,pf-market-001,Will Ethereum outperform Bitcoin this month?,Crypto market for BNB Chain,crypto|ethereum|global,2026-08-04T12:00:00Z,2100,SRC-0009,"{\"source\":\"sample\",\"platform\":\"predict_fun\"}"
+PF-0002,predict_fun,bsc,pf-market-002,Will the Eurovision winner be from Sweden?,European entertainment market,entertainment|europe|music,2026-08-05T12:00:00Z,500,SRC-0010,"{\"source\":\"sample\",\"platform\":\"predict_fun\"}"
+PF-0003,predict_fun,bsc,pf-market-003,Untitled market with no useful tags,Placeholder market with weak metadata,,2026-08-06T12:00:00Z,100,SRC-0011,"{\"source\":\"sample\",\"platform\":\"predict_fun\"}"
