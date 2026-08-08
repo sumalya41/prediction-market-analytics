@@ -10,7 +10,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from transform.init_db import init_db, connect
+from transform.init_db import connect, init_db
+from transform.load_taxonomy import load_taxonomy_csv
+from transform.normalize_events import apply_taxonomy, normalize_raw_events
 
 
 SAMPLE_EVENTS_PATH = Path("data/sample/sample_events.csv")
@@ -53,93 +55,6 @@ def load_sample_events(con) -> int:
     return len(rows)
 
 
-def normalize_events(con) -> None:
-    con.execute("DELETE FROM stg.events_normalized")
-    con.execute(
-        """
-        INSERT INTO stg.events_normalized
-        SELECT
-            event_id,
-            platform,
-            chain,
-            market_id,
-            market_title,
-            description,
-            CASE
-                WHEN tags IS NULL OR trim(tags) = '' THEN []::VARCHAR[]
-                ELSE string_split(tags, '|')
-            END AS tags,
-            event_ts,
-            amount_usd,
-            source_id
-        FROM raw.events
-        """
-    )
-
-
-def load_taxonomy(con) -> int:
-    con.execute("DELETE FROM taxonomy.category_map")
-
-    if not TAXONOMY_PATH.exists():
-        return 0
-
-    with TAXONOMY_PATH.open("r", encoding="utf-8", newline="") as handle:
-        reader = csv.DictReader(handle)
-        rows = list(reader)
-
-    if rows:
-        con.executemany(
-            """
-            INSERT INTO taxonomy.category_map (
-                rule_id, platform, field, match_type, pattern,
-                category, region, priority, notes, source_id
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            """,
-            [
-                (
-                    row["rule_id"],
-                    row["platform"],
-                    row["field"],
-                    row["match_type"],
-                    row["pattern"],
-                    row["category"] or None,
-                    row["region"] or None,
-                    int(row["priority"]) if row["priority"] else None,
-                    row["notes"],
-                    row["source_id"],
-                )
-                for row in rows
-            ],
-        )
-
-    return len(rows)
-
-
-def label_events(con) -> None:
-    con.execute("DELETE FROM marts.events_labeled")
-    con.execute(
-        """
-        INSERT INTO marts.events_labeled
-        SELECT
-            event_id,
-            platform,
-            chain,
-            market_id,
-            market_title,
-            description,
-            tags,
-            event_ts,
-            amount_usd,
-            'other' AS category,
-            'global' AS region,
-            NULL AS category_rule_id,
-            NULL AS region_rule_id,
-            source_id
-        FROM stg.events_normalized
-        """
-    )
-
-
 def print_aggregate(con) -> None:
     rows = con.execute(
         """
@@ -164,9 +79,9 @@ def main() -> None:
     db_path = init_db()
     with connect(db_path) as con:
         loaded = load_sample_events(con)
-        normalize_events(con)
-        taxonomy_rows = load_taxonomy(con)
-        label_events(con)
+        normalize_raw_events(con)
+        taxonomy_rows = load_taxonomy_csv(con, TAXONOMY_PATH)
+        apply_taxonomy(con)
         labeled_count = con.execute("SELECT count(*) FROM marts.events_labeled").fetchone()[0]
 
         print(f"DuckDB path: {db_path}")

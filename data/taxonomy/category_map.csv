@@ -1,1 +1,31 @@
 rule_id,platform,field,match_type,pattern,category,region,priority,notes,source_id
+PM-001,polymarket,tags,exact,election,politics,,100,Assumed tag pattern for election markets,SRC-0001
+PM-002,polymarket,market_title,contains,president,politics,,90,Assumed title pattern for presidential markets,SRC-0001
+PM-003,polymarket,description,contains,senate,politics,,80,Assumed description pattern for legislative markets,SRC-0001
+PM-004,polymarket,tags,exact,bitcoin,crypto,global,95,Assumed crypto tag mapping,SRC-0001
+PM-005,polymarket,market_title,regex,\b(nba|nfl|soccer|tennis)\b,sports,,88,Assumed sports title vocabulary,SRC-0001
+PM-006,polymarket,description,contains,oscars,entertainment,,70,Assumed entertainment description pattern,SRC-0001
+PM-007,polymarket,tags,exact,us,,north_america,85,Assumed region tag mapping for North America,SRC-0001
+PM-008,polymarket,market_title,contains,europe,,europe,75,Assumed region title mapping for Europe,SRC-0001
+PM-009,polymarket,description,contains,asia_pacific,,asia_pacific,65,Assumed region description mapping for APAC,SRC-0001
+PM-010,polymarket,tags,regex,^(global|worldwide)$,,global,60,Assumed global fallback region tag,SRC-0001
+LM-001,limitless,tags,exact,inflation,macro,,100,Assumed macro tag mapping,SRC-0002
+LM-002,limitless,market_title,contains,fed,macro,,90,Assumed Fed title mapping,SRC-0002
+LM-003,limitless,description,contains,fomc,macro,,85,Assumed FOMC description mapping,SRC-0002
+LM-004,limitless,tags,exact,btc,crypto,global,95,Assumed BTC tag mapping,SRC-0002
+LM-005,limitless,market_title,contains,ethereum,crypto,global,92,Assumed Ethereum title mapping,SRC-0002
+LM-006,limitless,description,regex,\b(nba|nfl|soccer)\b,sports,,80,Assumed sports description mapping,SRC-0002
+LM-007,limitless,tags,exact,uk,,europe,78,Assumed Europe region tag mapping,SRC-0002
+LM-008,limitless,market_title,contains,brazil,,latin_america,74,Assumed Latin America title mapping,SRC-0002
+LM-009,limitless,description,contains,japan,,asia_pacific,72,Assumed APAC description mapping,SRC-0002
+LM-010,limitless,tags,exact,global,,global,60,Assumed global fallback tag,SRC-0002
+PF-001,predict_fun,tags,exact,oscars,entertainment,,100,Assumed Oscars entertainment tag,SRC-0003
+PF-002,predict_fun,market_title,contains,grammys,entertainment,,90,Assumed Grammys title mapping,SRC-0003
+PF-003,predict_fun,description,contains,eurovision,entertainment,,85,Assumed Eurovision description mapping,SRC-0003
+PF-004,predict_fun,tags,exact,sol,crypto,global,95,Assumed SOL crypto tag mapping,SRC-0003
+PF-005,predict_fun,market_title,contains,gdp,macro,,88,Assumed GDP macro title mapping,SRC-0003
+PF-006,predict_fun,description,contains,referendum,politics,,80,Assumed referendum politics description mapping,SRC-0003
+PF-007,predict_fun,tags,exact,canada,,north_america,78,Assumed Canada region tag mapping,SRC-0003
+PF-008,predict_fun,market_title,contains,argentina,,latin_america,76,Assumed Argentina region title mapping,SRC-0003
+PF-009,predict_fun,description,contains,saudi arabia,,mena,74,Assumed MENA description mapping,SRC-0003
+PF-010,predict_fun,tags,regex,^(apac|asia_pacific)$,,asia_pacific,70,Assumed APAC fallback region tag,SRC-0003
