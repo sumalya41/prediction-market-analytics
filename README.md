@@ -122,6 +122,10 @@ The dashboard normalizes live events into `data/outputs/parquet/live_market_even
 
 This repository is ready for Streamlit Cloud deployment.
 
+Live deployed app:
+
+- https://prediction-market-analytics-gysvbsyvscushyhwjmxaws.streamlit.app/
+
 1. Open https://share.streamlit.io and sign in with GitHub.
 2. Click New app.
 3. Select repository `sumalya41/prediction-market-analytics`.
