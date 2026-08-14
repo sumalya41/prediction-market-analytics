@@ -118,6 +118,24 @@ python -m streamlit run dashboard.py
 
 The dashboard normalizes live events into `data/outputs/parquet/live_market_events.parquet`, infers display categories from market text and tags, and keeps the last successful live snapshot when a later refresh cannot reach an API. It does not fall back to synthetic marts.
 
+### Deploy To Streamlit Community Cloud
+
+This repository is ready for Streamlit Cloud deployment.
+
+1. Open https://share.streamlit.io and sign in with GitHub.
+2. Click New app.
+3. Select repository `sumalya41/prediction-market-analytics`.
+4. Select branch `main`.
+5. Set Main file path to `streamlit_app.py`.
+6. Click Deploy.
+
+If you need API-backed panels (Dune or other providers), add secrets in Streamlit Cloud:
+
+- Open App settings -> Secrets.
+- Add keys such as `DUNE_API_KEY` and `DUNE_QUERY_ID` as needed.
+
+If the in-app Deploy button shows "app code is not connected to a remote GitHub repository", redeploy from https://share.streamlit.io using the steps above. That path is the most reliable for first-time app creation.
+
 The public event feeds do not expose participant country or region. Accordingly, live rows use `country_code=GLOBAL` and `region=Global`; country-level demand estimates remain a separate synthetic validation workflow until a geographic participant source is connected.
 
 Optional environment variables:
