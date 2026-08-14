@@ -42,6 +42,26 @@ def init_db(db_path: Path | None = None) -> Path:
 
         con.execute(
             """
+            CREATE TABLE IF NOT EXISTS meta.regulatory_overlay (
+                country_code VARCHAR,
+                country_name VARCHAR,
+                platform VARCHAR,
+                access_status VARCHAR,
+                restriction_basis VARCHAR,
+                verification_status VARCHAR,
+                confidence VARCHAR,
+                source_url VARCHAR,
+                source_type VARCHAR,
+                evidence_text VARCHAR,
+                verified_at TIMESTAMP,
+                verified_by VARCHAR,
+                notes VARCHAR,
+                loaded_at TIMESTAMP DEFAULT current_timestamp
+            )
+            """
+        )  
+        con.execute(
+            """
             CREATE TABLE IF NOT EXISTS meta.sources (
                 source_id VARCHAR PRIMARY KEY,
                 platform VARCHAR,
@@ -89,6 +109,70 @@ def init_db(db_path: Path | None = None) -> Path:
                 source_id VARCHAR,
                 raw_json VARCHAR,
                 ingested_at TIMESTAMP DEFAULT current_timestamp
+            )
+            """
+        )
+
+        con.execute(
+            """
+            CREATE TABLE IF NOT EXISTS raw.market_universe (
+                market_ticker VARCHAR PRIMARY KEY,
+                event_ticker VARCHAR,
+                series_ticker VARCHAR,
+                market_title VARCHAR,
+                event_title VARCHAR,
+                series_title VARCHAR,
+                market_status VARCHAR,
+                kalshi_category VARCHAR,
+                tags VARCHAR,
+                contract_volume DOUBLE,
+                open_interest DOUBLE,
+                open_time TIMESTAMP,
+                close_time TIMESTAMP,
+                discovered_at TIMESTAMP,
+                updated_at TIMESTAMP
+            )
+            """
+        )
+
+        con.execute(
+            """
+            CREATE TABLE IF NOT EXISTS taxonomy.tag_hierarchy (
+                tag VARCHAR PRIMARY KEY,
+                segment VARCHAR,
+                subsegment VARCHAR,
+                fetched_at TIMESTAMP DEFAULT current_timestamp
+            )
+            """
+        )
+
+        con.execute(
+            """
+            CREATE TABLE IF NOT EXISTS taxonomy.market_classification (
+                market_ticker VARCHAR PRIMARY KEY,
+                primary_segment VARCHAR,
+                secondary_segment VARCHAR,
+                topic VARCHAR,
+                entities VARCHAR,
+                tags VARCHAR,
+                country VARCHAR,
+                region VARCHAR,
+                geographic_scope VARCHAR,
+                classification_method VARCHAR,
+                classification_confidence DOUBLE,
+                classified_at TIMESTAMP,
+                classifier_version VARCHAR
+            )
+            """
+        )
+
+        con.execute(
+            """
+            CREATE TABLE IF NOT EXISTS marts.category_demand (
+                category VARCHAR,
+                market_count BIGINT,
+                total_volume DOUBLE,
+                created_at TIMESTAMP DEFAULT current_timestamp
             )
             """
         )

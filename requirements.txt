@@ -1,7 +1,13 @@
 duckdb
 pandas
 requests
+pytrends
+praw
 python-dotenv
 PyYAML
 tqdm
 pytest
+streamlit
+dune-client
+fastapi
+uvicorn

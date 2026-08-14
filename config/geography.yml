@@ -1,0 +1,42 @@
+countries:
+  - US
+  - CA
+  - GB
+  - DE
+  - FR
+  - IN
+  - JP
+  - KR
+  - AU
+  - BR
+  - MX
+  - AR
+  - SG
+  - AE
+  - ZA
+
+regions:
+  US: North America
+  CA: North America
+  MX: Latin America
+  BR: Latin America
+  AR: Latin America
+  GB: Europe
+  DE: Europe
+  FR: Europe
+  IN: Asia-Pacific
+  JP: Asia-Pacific
+  KR: Asia-Pacific
+  AU: Asia-Pacific
+  SG: Asia-Pacific
+  AE: Middle East
+  ZA: Africa
+
+reconciliation:
+  tolerance: 1.0e-8
+  warning_tolerance: 1.0e-6
+
+methods:
+  geography: geo_demand_v1
+  opportunity: opportunity_v1
+  regulation: regulatory_overlay_v1

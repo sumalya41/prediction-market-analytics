@@ -1,0 +1,7 @@
+platform,source_type,source_name,source_url,official_domain,priority,verification_status,notes
+polymarket,policy,Polymarket geographic restrictions,,polymarket.com,1,needs_verification,
+polymarket,official,Polymarket Terms of Use,,polymarket.com,2,needs_verification,
+kalshi,member_agreement,Kalshi Member Agreement,,kalshi.com,1,needs_verification,
+kalshi,official,Kalshi regulatory/member documentation,,kalshi.com,2,needs_verification,
+predict_fun,official,Predict.fun Terms / eligibility,,predict.fun,1,needs_verification,
+limitless,official,Limitless Terms / eligibility,,limitless.exchange,1,needs_verification,

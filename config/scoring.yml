@@ -1,0 +1,89 @@
+weights:
+  demand:
+    activity: 0.45
+    interest: 0.35
+    participation: 0.20
+
+  activity:
+    traffic: 0.45
+    wallet: 0.35
+    participant: 0.20
+
+  interest:
+    search: 0.50
+    social: 0.30
+    traffic: 0.20
+
+  participation:
+    active_wallet: 0.60
+    participant: 0.40
+
+  liquidity:
+    volume: 0.30
+    trade: 0.20
+    depth: 0.25
+    liquidity: 0.15
+    inverse_spread: 0.10
+
+  expansion:
+    demand: 0.30
+    growth: 0.20
+    category_fit: 0.15
+    regulatory_feasibility: 0.15
+    liquidity: 0.10
+    competition_gap: 0.10
+
+  confidence:
+    source_count: 0.20
+    source_diversity: 0.25
+    completeness: 0.25
+    coverage: 0.15
+    agreement: 0.15
+
+normalization:
+  method: minmax
+  winsorize: true
+  lower_quantile: 0.01
+  upper_quantile: 0.99
+
+growth:
+  current_window_days: 30
+  previous_window_days: 30
+  clip_min: -1.0
+  clip_max: 5.0
+
+thresholds:
+  high: 0.70
+  low: 0.70
+
+sensitivity:
+  scenarios:
+    baseline:
+      demand:
+        activity: 0.45
+        interest: 0.35
+        participation: 0.20
+
+    high_activity_weight:
+      demand:
+        activity: 0.70
+        interest: 0.20
+        participation: 0.10
+
+    high_interest_weight:
+      demand:
+        activity: 0.20
+        interest: 0.70
+        participation: 0.10
+
+    high_participation_weight:
+      demand:
+        activity: 0.20
+        interest: 0.20
+        participation: 0.60
+
+    equal_weights:
+      demand:
+        activity: 0.3333333333
+        interest: 0.3333333333
+        participation: 0.3333333334

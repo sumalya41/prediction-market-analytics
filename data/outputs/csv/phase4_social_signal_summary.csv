@@ -1,0 +1,161 @@
+country,platform,trends_interest,reddit_mentions,restricted_interest_score,restricted_interest_flag,lunar_interactions_24h,lunar_num_posts_24h,method_version,evidence_level,data_status,calculation_timestamp
+Kosovo,Kalshi,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mayotte,Kalshi,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Hong Kong,Limitless,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Singapore,Polymarket,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Tajikistan,Polymarket,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Botswana,Predict.fun,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+St. Barthélemy,Predict.fun,100.0,0,0.7,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Netherlands,Polymarket,62.666666666666664,0,0.4387,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Seychelles,Kalshi,51.0,0,0.357,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Israel,Polymarket,45.0,0,0.315,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United States,Polymarket,42.666666666666664,0,0.2987,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Hong Kong,Polymarket,40.0,0,0.28,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Canada,Polymarket,39.666666666666664,0,0.2777,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Belgium,Polymarket,35.0,0,0.245,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Malaysia,Polymarket,28.0,0,0.196,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Chile,Polymarket,26.0,0,0.182,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Sweden,Polymarket,26.0,0,0.182,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+South Korea,Polymarket,24.5,0,0.1715,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Colombia,Polymarket,24.0,0,0.168,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Peru,Polymarket,24.0,0,0.168,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Germany,Polymarket,22.0,0,0.154,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mexico,Polymarket,20.0,0,0.14,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+France,Polymarket,16.0,0,0.112,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United Kingdom,Polymarket,15.5,0,0.1085,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Italy,Polymarket,15.0,0,0.105,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Spain,Polymarket,15.0,0,0.105,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Taiwan,Polymarket,14.0,0,0.098,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Maldives,Polymarket,11.0,0,0.077,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Poland,Polymarket,11.0,0,0.077,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Australia,Polymarket,10.0,0,0.07,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Japan,Polymarket,8.5,0,0.0595,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Netherlands,Kalshi,8.0,0,0.056,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Congo - Kinshasa,Polymarket,8.0,0,0.056,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+South Korea,Kalshi,7.0,0,0.049,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Brazil,Polymarket,7.0,0,0.049,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+India,Polymarket,7.0,0,0.049,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Singapore,Kalshi,6.0,0,0.042,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United States,Kalshi,6.0,0,0.042,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Bangladesh,Polymarket,4.0,0,0.028,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Canada,Kalshi,3.0,0,0.021,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Iraq,Polymarket,3.0,0,0.021,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Norway,Polymarket,3.0,0,0.021,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Argentina,Kalshi,2.0,0,0.014,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Germany,Kalshi,2.0,0,0.014,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mexico,Kalshi,2.0,0,0.014,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United Kingdom,Kalshi,2.0,0,0.014,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+New Zealand,Polymarket,2.0,0,0.014,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Australia,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Brazil,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+India,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Japan,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Poland,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Spain,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Türkiye,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Vietnam,Kalshi,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Argentina,Polymarket,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Vietnam,Polymarket,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Canada,Predict.fun,1.0,0,0.007,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Bangladesh,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Belgium,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Botswana,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Chile,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Colombia,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Congo - Kinshasa,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+France,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Hong Kong,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Iraq,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Israel,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Italy,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Malaysia,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Maldives,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+New Zealand,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Norway,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Peru,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+St. Barthélemy,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Sweden,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Taiwan,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Tajikistan,Kalshi,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Argentina,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Australia,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Bangladesh,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Belgium,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Botswana,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Brazil,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Canada,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Chile,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Colombia,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Congo - Kinshasa,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+France,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Germany,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+India,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Iraq,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Israel,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Italy,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Japan,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Kosovo,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Malaysia,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Maldives,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mayotte,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mexico,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Netherlands,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+New Zealand,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Norway,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Peru,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Poland,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Seychelles,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Singapore,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+South Korea,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Spain,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+St. Barthélemy,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Sweden,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Taiwan,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Tajikistan,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Türkiye,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United Kingdom,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United States,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Vietnam,Limitless,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Botswana,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Kosovo,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mayotte,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Seychelles,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+St. Barthélemy,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Türkiye,Polymarket,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Argentina,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Australia,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Bangladesh,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Belgium,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Brazil,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Chile,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Colombia,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Congo - Kinshasa,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+France,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Germany,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Hong Kong,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+India,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Iraq,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Israel,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Italy,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Japan,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Kosovo,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Malaysia,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Maldives,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mayotte,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Mexico,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Netherlands,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+New Zealand,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Norway,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Peru,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Poland,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Seychelles,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Singapore,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+South Korea,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Spain,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Sweden,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Taiwan,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Tajikistan,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Türkiye,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United Kingdom,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+United States,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z
+Vietnam,Predict.fun,0.0,0,0.0,False,,,phase4_social_signals_v1,mixed,derived,2026-08-14T14:41:25Z

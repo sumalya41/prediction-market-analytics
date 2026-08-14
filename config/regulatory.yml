@@ -1,0 +1,16 @@
+accessibility_weights:
+  website_access: 0.20
+  trading_access: 0.40
+  funding_access: 0.20
+  withdrawal_access: 0.20
+
+status_values:
+  allowed: 1.0
+  restricted: 0.5
+  blocked: 0.0
+  unclear: 0.25
+  unknown: 0.0
+
+classification_thresholds:
+  high_access: 0.70
+  low_access: 0.70

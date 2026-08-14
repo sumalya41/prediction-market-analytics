@@ -1,0 +1,53 @@
+seed: 42
+
+start_date: "2026-05-04"
+end_date: "2026-08-01"
+
+platforms:
+  - polymarket
+  - kalshi
+  - predictfun
+  - limitless
+
+categories:
+  - Sports
+  - Crypto
+  - Politics
+  - Elections
+  - Entertainment
+  - Financials
+  - Climate and Weather
+  - Science and Technology
+
+countries:
+  - US
+  - CA
+  - GB
+  - DE
+  - FR
+  - IN
+  - JP
+  - KR
+  - AU
+  - BR
+  - MX
+  - AR
+  - SG
+  - AE
+  - ZA
+
+event_windows:
+  - canonical_event_id: SYN_FIFA_WC_2026
+    category: Sports
+    event_date: "2026-06-15"
+    synthetic: true
+
+  - canonical_event_id: SYN_US_ELECTION_2026
+    category: Politics
+    event_date: "2026-07-01"
+    synthetic: true
+
+  - canonical_event_id: SYN_BTC_EVENT_2026
+    category: Crypto
+    event_date: "2026-07-20"
+    synthetic: true

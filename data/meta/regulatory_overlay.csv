@@ -1,0 +1,13 @@
+country_code,country_name,platform,access_status,restriction_basis,verification_status,confidence,source_url,source_type,evidence_text,verified_at,verified_by,notes
+IN,India,polymarket,unknown,unknown,needs_verification,low,,,,,,
+IN,India,kalshi,unknown,unknown,needs_verification,low,,,,,,
+IN,India,predict_fun,unknown,unknown,needs_verification,low,,,,,,
+IN,India,limitless,unknown,unknown,needs_verification,low,,,,,,
+US,United States,polymarket,unknown,unknown,needs_verification,low,,,,,,
+US,United States,kalshi,unknown,unknown,needs_verification,low,,,,,,
+US,United States,predict_fun,unknown,unknown,needs_verification,low,,,,,,
+US,United States,limitless,unknown,unknown,needs_verification,low,,,,,,
+GB,United Kingdom,polymarket,unknown,unknown,needs_verification,low,,,,,,
+GB,United Kingdom,kalshi,unknown,unknown,needs_verification,low,,,,,,
+GB,United Kingdom,predict_fun,unknown,unknown,needs_verification,low,,,,,,
+GB,United Kingdom,limitless,unknown,unknown,needs_verification,low,,,,,,

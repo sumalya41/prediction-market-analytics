@@ -1,0 +1,4 @@
+canonical_event_id,platform_event_id,platform,category,event_date,event_name,evidence_level
+SYN_FIFA_WC_2026,synthetic_polymarket_001,polymarket,Sports,2026-06-15,FIFA World Cup synthetic event,synthetic
+SYN_US_ELECTION_2026,synthetic_kalshi_001,kalshi,Politics,2026-07-01,US Election synthetic event,synthetic
+SYN_BTC_EVENT_2026,synthetic_limitless_001,limitless,Crypto,2026-07-20,BTC synthetic event,synthetic
